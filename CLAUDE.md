@@ -8,8 +8,8 @@ No build step: edit the files and push to `main`; Pages deploys in about a minut
   (`privacy.html`). App Store Connect links to both, so keep these URLs stable.
 - `style.css` (light and dark).
 - `logo.svg`: the studio logo (rounded corners), used in the header and as the favicon:
-  Bubble Rock balanced at the edge of South Bubble's pink-granite cliff above Jordan Pond,
-  with spruce, far ridges and shades throughout. `logo.png` is the square 1000×1000 version
+  the view from South Bubble's summit: a lumpy (not round) Bubble Rock on the pink-granite
+  ledge, Jordan Pond below between the mountains, and the ocean with islands on the horizon. `logo.png` is the square 1000×1000 version
   used as the GitHub organization's profile picture.
 
 Rules:

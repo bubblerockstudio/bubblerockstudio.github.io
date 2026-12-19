@@ -2,91 +2,110 @@
   <defs>
     <clipPath id="round"><rect width="1000" height="1000" rx="225"/></clipPath>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2f66c2"/>
-      <stop offset="0.55" stop-color="#7fb4e2"/>
-      <stop offset="0.8" stop-color="#f2d6b3"/>
+      <stop offset="0" stop-color="#2d63bd"/>
+      <stop offset="0.6" stop-color="#8dbde6"/>
+      <stop offset="1" stop-color="#f4dcbc"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7aa7cf"/>
+      <stop offset="1" stop-color="#4f84b3"/>
     </linearGradient>
     <linearGradient id="pond" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#5b97c4"/>
-      <stop offset="1" stop-color="#2c5f8a"/>
+      <stop offset="0" stop-color="#6fa3cc"/>
+      <stop offset="1" stop-color="#2d628f"/>
     </linearGradient>
-    <linearGradient id="ledgeTop" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e6c1ad"/>
-      <stop offset="1" stop-color="#c99b87"/>
+    <linearGradient id="ledge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5bfab"/>
+      <stop offset="1" stop-color="#c3937f"/>
     </linearGradient>
-    <linearGradient id="cliffFace" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#b78574"/>
-      <stop offset="1" stop-color="#7e5649"/>
+    <linearGradient id="rockBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecd3c6"/>
+      <stop offset="0.55" stop-color="#bf9584"/>
+      <stop offset="1" stop-color="#7c5549"/>
     </linearGradient>
-    <radialGradient id="rock" cx="0.36" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#f1ddd2"/>
-      <stop offset="0.45" stop-color="#cfab9b"/>
-      <stop offset="0.85" stop-color="#94695c"/>
-      <stop offset="1" stop-color="#6f4c42"/>
-    </radialGradient>
+    <clipPath id="rockShape">
+      <path id="rockPath" d="M262 712 C 232 668 236 600 282 560 C 318 528 384 506 452 512 C 520 518 566 552 578 604 C 590 652 570 694 528 712 C 492 726 462 730 430 732 C 380 734 300 732 262 712 Z"/>
+    </clipPath>
   </defs>
+<g clip-path="url(#round)">
 
-  <g clip-path="url(#round)">
-  <!-- sky -->
   <rect width="1000" height="1000" fill="url(#sky)"/>
-  <g transform="translate(-130 -170) scale(1.25)">
-  <!-- far ridges across the valley -->
-  <path d="M0 600 C 140 540 260 520 380 548 C 500 576 600 500 720 492 C 840 484 930 530 1000 520 L1000 700 L0 700 Z" fill="#8eaecb"/>
-  <path d="M0 640 C 160 600 300 610 420 628 C 560 650 680 590 820 600 C 900 606 960 620 1000 615 L1000 720 L0 720 Z" fill="#6a8fb0"/>
-  <!-- forested far shore -->
-  <path d="M0 690 C 200 664 420 676 600 668 C 780 660 900 672 1000 666 L1000 740 L0 740 Z" fill="#2f5f4b"/>
-  <!-- Jordan Pond far below -->
-  <path d="M0 712 C 250 700 600 706 1000 700 L1000 1000 L0 1000 Z" fill="url(#pond)"/>
-  <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="7" stroke-linecap="round">
-    <path d="M700 760 H 860"/><path d="M760 820 H 960"/><path d="M680 900 H 820"/><path d="M820 960 H 940"/>
-  </g>
   <!-- a soft cloud -->
-  <g fill="#ffffff" opacity="0.55">
-    <ellipse cx="760" cy="230" rx="120" ry="34"/><ellipse cx="700" cy="214" rx="70" ry="30"/><ellipse cx="820" cy="212" rx="60" ry="26"/>
+  <g fill="#ffffff" opacity="0.5">
+    <ellipse cx="250" cy="200" rx="110" ry="30"/><ellipse cx="200" cy="186" rx="60" ry="26"/><ellipse cx="300" cy="184" rx="56" ry="24"/>
   </g>
 
-  <!-- spruce on the summit behind the boulder -->
-  <g fill="#1f4a3a">
-    <path d="M60 548 L92 420 L124 548 Z"/><path d="M110 552 L152 382 L194 552 Z"/>
-    <path d="M180 556 L214 446 L248 556 Z"/>
+  <!-- the ocean on the horizon, with islands -->
+  <rect y="420" width="1000" height="70" fill="url(#sea)"/>
+  <g fill="#4d7a74">
+    <path d="M380 432 C 400 420 430 420 450 432 Z"/><path d="M470 436 C 500 424 540 424 566 436 Z"/>
+    <path d="M610 430 C 626 422 646 422 660 430 Z"/>
   </g>
-  <g fill="#2e6a50">
-    <path d="M20 556 L50 454 L80 556 Z"/><path d="M236 562 L260 480 L284 562 Z"/>
+  <!-- coastal lowland beyond the pond -->
+  <path d="M0 484 C 200 470 420 476 520 480 C 700 486 860 470 1000 476 L1000 560 L0 560 Z" fill="#5f8a78"/>
+
+  <!-- mountains flanking the pond: far, then near -->
+  <path d="M0 410 C 90 380 170 360 240 372 C 320 386 380 450 470 528 L0 560 Z" fill="#7d9ab4"/>
+  <path d="M1000 380 C 920 350 860 340 800 352 C 720 368 640 450 560 528 L1000 560 Z" fill="#6f8fab"/>
+  <path d="M0 470 C 80 440 150 430 220 446 C 290 462 350 510 440 560 L0 600 Z" fill="#3f6b58"/>
+  <path d="M1000 452 C 930 430 860 428 790 446 C 720 464 650 512 590 560 L1000 600 Z" fill="#355f4e"/>
+
+  <!-- Jordan Pond, stretching away between them -->
+  <path d="M470 528 L 560 528 C 640 600 720 660 820 740 L 300 740 C 370 660 420 600 470 528 Z" fill="url(#pond)"/>
+  <g stroke="#ffffff" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round">
+    <path d="M505 560 H 540"/><path d="M480 610 H 560"/><path d="M560 670 H 680"/><path d="M420 700 H 520"/>
+  </g>
+  <!-- forest on the near shores -->
+  <path d="M0 600 C 120 590 230 610 330 650 C 300 690 280 720 270 760 L0 760 Z" fill="#2b5a46"/>
+  <path d="M1000 600 C 900 596 800 640 760 690 C 800 720 840 740 860 770 L1000 770 Z" fill="#244f3e"/>
+  <g fill="#1d4434">
+    <path d="M760 690 L 782 630 L 804 690 Z"/><path d="M800 700 L 826 624 L 852 700 Z"/>
+    <path d="M850 690 L 872 640 L 894 690 Z"/><path d="M900 680 L 928 606 L 956 680 Z"/>
   </g>
 
-  <!-- South Bubble: the summit slopes down to a sheer edge -->
-  <path d="M0 540 C 200 548 420 566 600 598 L 668 610 L 650 700 L 676 790 L 644 880 L 664 1000 L 0 1000 Z" fill="#a8796a"/>
-  <!-- granite facets in the cliff face -->
-  <path d="M668 610 L 650 700 L 676 790 L 644 880 L 664 1000 L 560 1000 L 590 860 L 570 760 L 600 640 Z" fill="#7d5347"/>
-  <path d="M600 640 L 570 760 L 590 860 L 560 1000 L 470 1000 L 500 820 L 480 700 Z" fill="#94665a"/>
-  <path d="M480 700 L 500 820 L 470 1000 L 330 1000 L 380 840 L 350 720 Z" fill="#b28374"/>
-  <path d="M350 720 L 380 840 L 330 1000 L 0 1000 L 0 660 Z" fill="#c0907f"/>
-  <path d="M668 610 L 650 700 L 676 790 L 690 760 L 672 690 Z" fill="#5e3c33"/>
-  <g stroke="#5e3c33" stroke-opacity="0.5" stroke-width="5" stroke-linecap="round" fill="none">
-    <path d="M250 700 C 240 760 260 820 245 900"/>
-    <path d="M430 760 C 420 820 440 880 425 960"/>
+  <!-- the wooded flank of the Bubble dropping down to the pond's near shore -->
+  <linearGradient id="slope" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f5f49"/><stop offset="1" stop-color="#173a2c"/></linearGradient>
+  <path d="M260 736 C 420 744 640 736 840 752 C 900 758 960 760 1000 760 L1000 1000 L0 1000 Z" fill="url(#slope)"/>
+  <g fill="#1a4031">
+    <path d="M640 790 L 664 726 L 688 790 Z"/><path d="M680 800 L 708 716 L 736 800 Z"/>
+    <path d="M730 800 L 754 740 L 778 800 Z"/><path d="M770 810 L 800 724 L 830 810 Z"/>
+    <path d="M830 812 L 856 746 L 882 812 Z"/><path d="M870 820 L 902 730 L 934 820 Z"/>
+    <path d="M930 820 L 956 750 L 982 820 Z"/><path d="M960 830 L 990 744 L 1020 830 Z"/>
   </g>
-  <!-- the summit surface -->
-  <path d="M0 540 C 200 548 420 566 600 598 L 668 610 L 664 624 C 430 600 220 584 0 580 Z" fill="url(#ledgeTop)"/>
-  <path d="M0 580 C 220 584 430 600 664 624 L 650 660 C 420 640 200 630 0 640 Z" fill="#cfa08d" opacity="0.6"/>
-
-  <!-- spruce tips along the cliff base, by the water -->
-  <g fill="#1f4a3a">
-    <path d="M664 1000 L 690 900 L 716 1000 Z"/><path d="M700 1000 L 734 870 L 768 1000 Z"/>
-    <path d="M752 1000 L 776 916 L 800 1000 Z"/>
+  <g fill="#11301f">
+    <path d="M650 900 L 684 806 L 718 900 Z"/><path d="M720 910 L 756 812 L 792 910 Z"/>
+    <path d="M800 920 L 838 816 L 876 920 Z"/><path d="M880 916 L 916 820 L 952 916 Z"/>
+    <path d="M940 930 L 976 826 L 1012 930 Z"/><path d="M680 1010 L 720 900 L 760 1010 Z"/>
+    <path d="M770 1010 L 812 896 L 854 1010 Z"/><path d="M860 1010 L 904 900 L 948 1010 Z"/>
   </g>
 
-  <!-- Bubble Rock, balanced at the very edge -->
-  <ellipse cx="590" cy="604" rx="58" ry="8" fill="#4a2f28" opacity="0.4"/>
-  <ellipse cx="582" cy="512" rx="100" ry="90" fill="url(#rock)"/>
-  <g fill="#ffffff" opacity="0.35">
-    <circle cx="536" cy="466" r="4"/><circle cx="566" cy="496" r="3"/><circle cx="620" cy="474" r="3"/>
-    <circle cx="506" cy="516" r="3"/><circle cx="596" cy="546" r="4"/><circle cx="644" cy="534" r="3"/>
+  <!-- South Bubble's summit ledge, ending at the cliff edge -->
+  <path d="M0 690 C 180 684 380 700 560 738 L 610 752 L 600 820 L 628 900 L 610 1000 L0 1000 Z" fill="#b08070"/>
+  <path d="M610 752 L 600 820 L 628 900 L 610 1000 L 520 1000 L 540 880 L 520 800 L 560 760 Z" fill="#7b5145"/>
+  <path d="M520 800 L 540 880 L 520 1000 L 380 1000 L 420 880 L 390 820 Z" fill="#9a6b5e"/>
+  <path d="M390 820 L 420 880 L 380 1000 L 0 1000 L 0 780 Z" fill="#bd8e7d"/>
+  <path d="M0 690 C 180 684 380 700 560 738 L 610 752 L 604 770 C 400 732 200 720 0 724 Z" fill="url(#ledge)"/>
+  <g stroke="#6b463b" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M150 800 C 140 850 160 900 146 960"/><path d="M300 840 C 290 890 312 940 300 990"/>
   </g>
-  <g fill="#5a3a31" opacity="0.35">
-    <circle cx="550" cy="536" r="3"/><circle cx="634" cy="504" r="4"/><circle cx="580" cy="580" r="3"/>
-    <circle cx="516" cy="556" r="3"/><circle cx="658" cy="566" r="3"/>
+
+  <!-- Bubble Rock: a lumpy glacial boulder perched near the edge -->
+  <ellipse cx="438" cy="736" rx="70" ry="9" fill="#4a2f28" opacity="0.4"/>
+  <use href="#rockPath" fill="url(#rockBase)"/>
+  <g clip-path="url(#rockShape)">
+    <!-- facets: a lit top, a shaded right side and an undercut -->
+    <path d="M250 600 C 300 540 380 505 470 512 C 430 560 360 600 250 640 Z" fill="#f3e0d6" opacity="0.6"/>
+    <path d="M520 520 C 580 560 600 640 560 712 L 610 740 L 640 500 Z" fill="#6e4a40" opacity="0.55"/>
+    <path d="M240 690 C 330 700 450 700 590 680 L 600 760 L 230 760 Z" fill="#5e3e35" opacity="0.5"/>
+    <path d="M300 620 C 380 600 450 590 520 600" stroke="#8a6255" stroke-width="5" fill="none" opacity="0.5"/>
+    <g fill="#ffffff" opacity="0.35">
+      <circle cx="330" cy="590" r="4"/><circle cx="380" cy="560" r="3"/><circle cx="440" cy="580" r="4"/>
+      <circle cx="300" cy="650" r="3"/><circle cx="400" cy="640" r="3"/><circle cx="480" cy="630" r="3"/>
+    </g>
+    <g fill="#4e322a" opacity="0.35">
+      <circle cx="350" cy="680" r="3"/><circle cx="460" cy="680" r="4"/><circle cx="520" cy="600" r="3"/>
+      <circle cx="420" cy="610" r="3"/><circle cx="540" cy="660" r="3"/>
+    </g>
   </g>
-  </g>
-  </g>
+</g>
 </svg>
