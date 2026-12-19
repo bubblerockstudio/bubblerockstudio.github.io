@@ -6,7 +6,11 @@ No build step: edit the files and push to `main`; Pages deploys in about a minut
 - `index.html`: studio home (apps list, about the name, contact).
 - `ninetrail/`: Ninetrail's support page (`index.html`) and privacy policy
   (`privacy.html`). App Store Connect links to both, so keep these URLs stable.
-- `style.css` (light and dark), `logo.svg` (the balanced boulder).
+- `style.css` (light and dark).
+- `logo.svg`: the studio logo (rounded corners), used in the header and as the favicon:
+  Bubble Rock balanced at the edge of South Bubble's pink-granite cliff above Jordan Pond,
+  with spruce, far ridges and shades throughout. `logo.png` is the square 1000×1000 version
+  used as the GitHub organization's profile picture.
 
 Rules:
 - Public identity is Bubble Rock Studio, contact `bubblerockstudio.support@gmail.com`.
