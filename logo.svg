@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bubble Rock Studio">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a6fe0"/>
+      <stop offset="1" stop-color="#1f3fa8"/>
+    </linearGradient>
+    <radialGradient id="rock" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#e9d7cd"/>
+      <stop offset="0.6" stop-color="#c9a99a"/>
+      <stop offset="1" stop-color="#9c7c70"/>
+    </radialGradient>
+  </defs>
+  <rect width="120" height="120" rx="27" fill="url(#sky)"/>
+  <!-- granite ledge -->
+  <path d="M0 86 L42 80 L64 82 L120 74 L120 120 L0 120 Z" fill="#d9b8a8"/>
+  <path d="M0 96 L46 90 L120 86 L120 120 L0 120 Z" fill="#b8907f"/>
+  <!-- the balanced boulder, resting on a small point -->
+  <ellipse cx="63" cy="57" rx="25" ry="23" fill="url(#rock)"/>
+  <path d="M58 79 Q63 83 68 79" fill="#9c7c70"/>
+</svg>
