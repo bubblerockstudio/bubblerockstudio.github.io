@@ -20,3 +20,5 @@ Rules:
 - A new app gets its own folder (`<app>/index.html`, `<app>/privacy.html`, `<app>/icon.png`)
   and a card on the home page.
 - Privacy policies must stay true to what each app actually does.
+- An app not yet on the App Store shows "Coming soon to iPhone" on its home-page card
+  (`<span class="soon">`). Remove it on that app's release day.

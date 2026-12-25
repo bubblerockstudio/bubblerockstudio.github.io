@@ -249,6 +249,17 @@ nav { white-space: nowrap; }
   transition: border-color 0.15s, transform 0.15s;
 }
 
+.soon {
+  display: inline-block;
+  margin: 2px 0 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
 .game + .game {
   margin-top: 14px;
 }
