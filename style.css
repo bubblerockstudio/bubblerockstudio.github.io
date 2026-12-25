@@ -249,6 +249,10 @@ nav { white-space: nowrap; }
   transition: border-color 0.15s, transform 0.15s;
 }
 
+.game + .game {
+  margin-top: 14px;
+}
+
 .game:hover {
   border-color: var(--accent);
   transform: translateY(-1px);
